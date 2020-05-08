@@ -9,4 +9,4 @@ The player would want to keep playing the game as it provides a fresh way to exp
 After the first five minutes of gameplay, the player is left on a cliffhanger and not knowing what is yet to happen is curious and keeps on playing to see what happens. 
 
  it is a whole new way to experience a horror game. 
-  A description of the ‘first 5 minute’ experience that the user is expected to have. How do they navigate the initial menus? How long until they start playing the game? How are they introduced to game mechanics and game characters?  Why would they want to keep playing this game for more than 5 minutes? (500 words)
+  **A description of the ‘first 5 minute’ experience that the user is expected to have. How do they navigate the initial menus? How long until they start playing the game? How are they introduced to game mechanics and game characters?  Why would they want to keep playing this game for more than 5 minutes? (500 words)**

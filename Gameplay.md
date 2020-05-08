@@ -4,16 +4,16 @@ Gameplay
 
 The three core pillars with which this game is built upon are:
 
-Whimsical: there’s always a sense of childishness.
+_Whimsical_: there’s always a sense of childishness.
 This is shown through the scenery, dialogue, and through the representation of childhood fears in the enemies/monsters.
 
-Horror: the player should never feel comfortable or secure in their position within the game.
+_Horror_: the player should never feel comfortable or secure in their position within the game.
 This is represented through the music, ambience and certain intractable items in the game that may leave the player with a sense of curiosity and dread.
 
-Unreliability: the player should never trust what they’ve been told
+_Unreliability_: the player should never trust what they’ve been told
 This might include dialogue, notes, or posters with information about the story and character. These will lead the player to second guess any information they are given and encourage players to make hard decisions.
 
-Example Play Through
+**Example Play Through**
 
 The following demonstrates an example of gameplay;
 

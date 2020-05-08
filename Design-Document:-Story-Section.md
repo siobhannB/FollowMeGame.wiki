@@ -9,7 +9,7 @@ Littered throughout the game will be scraps of paper that hold diary entries - t
 **Gameplay**
 
 
-**Overview**
+_Overview_
 
 The three core pillars with which this game is built upon are:
 

@@ -10,7 +10,8 @@ As a horror based game, the colour grading is meant to be dark as if it was even
 The lighting will be limited but come primarily from above the character. In levels such as the cave area, the source of the lighting will at first come from the carryable torch item, but once that fails the player will only be able to see within a small radius around them. It becomes a good opportunity for the player to get immersed in the sound elements of the game.
 
 Here is the main colour palette for the game including the colour palette for the character and npcs:
-*need to add image here.
+![Colour_palette](https://user-images.githubusercontent.com/64455423/81397996-fa42fe00-915a-11ea-8d23-2b7eda707bd4.png)
+
 
 **Outlining **
 As a design choice, outlines for props, characters and npc are to be a darker shade of the base colour or none at all and be left up to shading. The style of the game relies on blending shading and lighting naturally to give depth to the game assets. 
